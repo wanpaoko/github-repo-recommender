@@ -2,13 +2,13 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { filterRepositories, repositories, sortRepositories } from '../assets/catalog.mjs';
 
-test('catalog includes twenty-one GitHub repository cards with dated star snapshots', () => {
-  assert.equal(repositories.length, 21);
+test('catalog includes twenty-two GitHub repository cards with dated star snapshots', () => {
+  assert.equal(repositories.length, 22);
   assert.deepEqual(repositories.map((item) => item.id), [
     'moli', 'archify', 'diagram-design', 'chroma', 'craft-anything', 'agency-agents',
     'metagpt', 'agent-desktop', 'openai-cookbook', 'knowledge-work-plugins', 'kiri',
     'browse', 'chartdb', 'dagster', 'humanizer-zh', 'last30days', 'modern-web-guidance',
-    'scrapling', 'codegraph', 'elephant-goldfish-model', 'floorplan',
+    'scrapling', 'codegraph', 'elephant-goldfish-model', 'floorplan', 'openspec',
   ]);
 
   const expected = [
@@ -33,6 +33,7 @@ test('catalog includes twenty-one GitHub repository cards with dated star snapsh
     ['codegraph', 'colbymchenry', 'codegraph', 78_591, '2026-11-24'],
     ['elephant-goldfish-model', 'google', 'elephant-goldfish-model', 22_800, '2026-11-25'],
     ['floorplan', 'haydenschmitty', 'floorplan', 6_808, '2026-11-25'],
+    ['openspec', 'Fission-AI', 'OpenSpec', 76_112, '2026-12-01'],
   ];
 
   for (const [id, owner, repository, stars, starsCheckedAt] of expected) {
@@ -51,14 +52,14 @@ test('catalog includes twenty-one GitHub repository cards with dated star snapsh
   }
 });
 
-test('star and name sorting cover all twenty-one repository cards', () => {
+test('star and name sorting cover all twenty-two repository cards', () => {
   const descending = sortRepositories(repositories);
   const ascending = sortRepositories(repositories, 'stars-asc');
   const alphabetical = sortRepositories(repositories, 'name-asc');
 
-  assert.equal(descending.length, 21);
+  assert.equal(descending.length, 22);
   assert.deepEqual(descending.map((item) => item.id), [
-    'agency-agents', 'scrapling', 'archify', 'codegraph', 'openai-cookbook', 'last30days',
+    'agency-agents', 'scrapling', 'archify', 'codegraph', 'openai-cookbook', 'openspec', 'last30days',
     'metagpt', 'diagram-design', 'craft-anything', 'knowledge-work-plugins', 'chroma',
     'agent-desktop', 'modern-web-guidance', 'moli', 'humanizer-zh', 'chartdb',
     'elephant-goldfish-model', 'dagster', 'floorplan', 'browse', 'kiri',
@@ -67,17 +68,17 @@ test('star and name sorting cover all twenty-one repository cards', () => {
     'kiri', 'browse', 'floorplan', 'dagster', 'elephant-goldfish-model', 'chartdb',
     'humanizer-zh', 'moli', 'modern-web-guidance', 'agent-desktop', 'chroma',
     'knowledge-work-plugins', 'craft-anything', 'diagram-design', 'metagpt', 'last30days',
-    'openai-cookbook', 'codegraph', 'archify', 'scrapling', 'agency-agents',
+    'openspec', 'openai-cookbook', 'codegraph', 'archify', 'scrapling', 'agency-agents',
   ]);
   assert.deepEqual(alphabetical.map((item) => item.id), [
     'agency-agents', 'agent-desktop', 'archify', 'browse', 'chartdb', 'chroma', 'codegraph',
     'craft-anything', 'dagster', 'diagram-design', 'elephant-goldfish-model', 'floorplan',
     'humanizer-zh', 'kiri', 'knowledge-work-plugins', 'last30days', 'metagpt',
-    'modern-web-guidance', 'moli', 'openai-cookbook', 'scrapling',
+    'modern-web-guidance', 'moli', 'openai-cookbook', 'openspec', 'scrapling',
   ]);
 });
 
-test('search and category filters find the twenty-one requested repositories', () => {
+test('search and category filters find the twenty-two requested repositories', () => {
   assert.deepEqual(filterRepositories(repositories, { query: 'headless browser' }).map((item) => item.id), ['moli']);
   assert.deepEqual(filterRepositories(repositories, { query: '互動式圖解' }).map((item) => item.id), ['archify']);
   assert.deepEqual(filterRepositories(repositories, { query: '品牌化視覺' }).map((item) => item.id), ['diagram-design']);
@@ -100,10 +101,11 @@ test('search and category filters find the twenty-one requested repositories', (
   assert.deepEqual(filterRepositories(repositories, { query: '繪製關聯圖到結構編輯' }).map((item) => item.id), ['chartdb']);
   assert.deepEqual(filterRepositories(repositories, { query: '草擬規格' }).map((item) => item.id), ['elephant-goldfish-model']);
   assert.deepEqual(filterRepositories(repositories, { query: '白話架構地圖' }).map((item) => item.id), ['floorplan']);
+  assert.deepEqual(filterRepositories(repositories, { query: '規格驅動開發' }).map((item) => item.id), ['openspec']);
   assert.deepEqual(filterRepositories(repositories, { category: '瀏覽器與網頁' }).map((item) => item.id), ['moli', 'browse', 'modern-web-guidance', 'scrapling']);
   assert.deepEqual(filterRepositories(repositories, { category: '圖表與視覺化' }).map((item) => item.id), ['archify', 'diagram-design', 'floorplan']);
   assert.deepEqual(filterRepositories(repositories, { category: '資料庫與資料設計' }).map((item) => item.id), ['chroma', 'chartdb', 'dagster']);
-  assert.deepEqual(filterRepositories(repositories, { category: 'AI 代理、寫作與研究' }).map((item) => item.id), ['craft-anything', 'agency-agents', 'metagpt', 'agent-desktop', 'openai-cookbook', 'knowledge-work-plugins', 'kiri', 'humanizer-zh', 'last30days', 'codegraph', 'elephant-goldfish-model']);
+  assert.deepEqual(filterRepositories(repositories, { category: 'AI 代理、寫作與研究' }).map((item) => item.id), ['craft-anything', 'agency-agents', 'metagpt', 'agent-desktop', 'openai-cookbook', 'knowledge-work-plugins', 'kiri', 'humanizer-zh', 'last30days', 'codegraph', 'elephant-goldfish-model', 'openspec']);
 });
 
 test('category filter keeps its selection while the project search text is empty', () => {
@@ -117,7 +119,7 @@ test('star sorting returns a new list with repositories in star order', () => {
 
   assert.notStrictEqual(descending, repositories);
   assert.deepEqual(descending.map((item) => item.id), [
-    'agency-agents', 'scrapling', 'archify', 'codegraph', 'openai-cookbook', 'last30days',
+    'agency-agents', 'scrapling', 'archify', 'codegraph', 'openai-cookbook', 'openspec', 'last30days',
     'metagpt', 'diagram-design', 'craft-anything', 'knowledge-work-plugins', 'chroma',
     'agent-desktop', 'modern-web-guidance', 'moli', 'humanizer-zh', 'chartdb',
     'elephant-goldfish-model', 'dagster', 'floorplan', 'browse', 'kiri',
@@ -126,7 +128,7 @@ test('star sorting returns a new list with repositories in star order', () => {
     'kiri', 'browse', 'floorplan', 'dagster', 'elephant-goldfish-model', 'chartdb',
     'humanizer-zh', 'moli', 'modern-web-guidance', 'agent-desktop', 'chroma',
     'knowledge-work-plugins', 'craft-anything', 'diagram-design', 'metagpt', 'last30days',
-    'openai-cookbook', 'codegraph', 'archify', 'scrapling', 'agency-agents',
+    'openspec', 'openai-cookbook', 'codegraph', 'archify', 'scrapling', 'agency-agents',
   ]);
 });
 

@@ -64,6 +64,10 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .masthead-link { color: #c6d0c2; text-decoration: none; font-size: 12px; }
 .masthead-link span, .closing-note a span, .site-footer a span { color: var(--bright); }
 .masthead-link:hover, .site-footer a:hover { color: var(--bright); }
+.masthead-actions { display: flex; align-items: center; gap: 14px; }
+.masthead-avatar { display: block; border-radius: 50%; line-height: 0; }
+.masthead-avatar img { width: 36px; height: 36px; border: 2px solid rgba(198, 208, 194, .5); border-radius: 50%; }
+.masthead-avatar:hover img { border-color: var(--bright); }
 
 .hero {
   position: relative;
@@ -262,6 +266,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .masthead { min-height: 66px; padding: 0 21px; }
   .wordmark { font-size: 10px; }
   .masthead-link { font-size: 10px; }
+  .masthead-actions { gap: 10px; }
+  .masthead-avatar img { width: 30px; height: 30px; }
   .hero { min-height: 478px; align-items: flex-start; }
   .hero::after { background: linear-gradient(90deg, rgba(18,35,31,.94), rgba(18,35,31,.83)); }
   .hero-content { width: auto; margin: 134px 21px 0; }

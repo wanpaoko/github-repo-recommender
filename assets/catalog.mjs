@@ -19,6 +19,7 @@ const repositoryStars = {
   'chroma-core/chroma': 29_808,
   'FoundationAgents/MetaGPT': 71_529,
   'openai/openai-cookbook': 77_566,
+  'Fission-AI/OpenSpec': 76_112,
   'LeeCheneler/kiri': 3,
 };
 
@@ -31,6 +32,7 @@ const repositoryStarsCheckedAt = {
   'storytold/craft-anything': '2026-11-30',
   'dagster-io/dagster': '2026-11-30',
   'chroma-core/chroma': '2026-11-30',
+  'Fission-AI/OpenSpec': '2026-12-01',
   'FoundationAgents/MetaGPT': '2026-11-30',
   'openai/openai-cookbook': '2026-11-30',
   'LeeCheneler/kiri': '2026-11-30',
@@ -266,6 +268,17 @@ export const repositories = [
     description: '由 Claude Code 或 Codex 讀取程式碼並繪製可縮放的互動式白話架構地圖，標出模組、檔案、畫面、前後端請求與外部服務關聯。',
     pickReason: '把完整程式碼庫轉成可探索的白話互動地圖，並內建健康檢查、近期 AI 變更追蹤與依規格規劃藍圖功能。',
     tags: ['架構地圖', '互動視覺化', 'Agent Plugin'],
+    kind: 'repository',
+  },
+  {
+    id: 'openspec',
+    name: 'OpenSpec',
+    owner: 'Fission-AI',
+    repository: 'OpenSpec',
+    category: 'AI 代理、寫作與研究',
+    description: '給 AI 程式助理用的規格驅動開發（SDD）工具，先把需求寫成規格與變更提案，再讓 AI 依規格實作。',
+    pickReason: '在動手寫程式前先和 AI 對齊需求與變更範圍，減少 AI 自行猜測需求造成的返工。',
+    tags: ['規格驅動開發', 'AI coding', '變更提案'],
     kind: 'repository',
   },
 ].map((repository) => {
