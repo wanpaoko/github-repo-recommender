@@ -63,7 +63,11 @@ function createRepositoryCard(repository) {
   const stars = document.createElement('span');
   stars.className = 'card-stars';
   const starCount = document.createElement('strong');
-  starCount.textContent = `${numberFormatter.format(repository.stars)} ★`;
+  const starIcon = document.createElement('span');
+  starIcon.className = 'star-icon';
+  starIcon.setAttribute('aria-hidden', 'true');
+  starIcon.textContent = '★';
+  starCount.append(`${numberFormatter.format(repository.stars)} `, starIcon);
   stars.append(starCount, document.createTextNode(`GitHub stars · ${repository.starsCheckedAt}`));
   bottom.append(tags, stars);
 
