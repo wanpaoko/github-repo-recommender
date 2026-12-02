@@ -1,0 +1,377 @@
+// 由 scripts/daily-skill.mjs 每日更新；手動編輯時維持相同欄位。
+export const repositoryData = [
+  {
+    "id": "moli",
+    "name": "Moli",
+    "owner": "lexmount",
+    "repository": "moli",
+    "category": "瀏覽器與網頁",
+    "description": "給 AI agent 使用的輕量 headless browser，可擷取網頁、搜尋及自動化瀏覽器任務。",
+    "pickReason": "瀏覽、搜尋、擷取網頁與自動化操作都由這個輕量 headless browser 處理。",
+    "tags": [
+      "瀏覽器",
+      "網頁擷取",
+      "自動化"
+    ],
+    "kind": "repository",
+    "stars": 24372,
+    "starsCheckedAt": "2026-11-24"
+  },
+  {
+    "id": "archify",
+    "name": "Archify",
+    "owner": "tt-a1i",
+    "repository": "archify",
+    "category": "圖表與視覺化",
+    "description": "把想法、計畫或程式碼轉成互動式圖解，並用圖表呈現系統架構與程式分析。",
+    "pickReason": "從想法、計畫到程式分析都能轉成互動圖解，適合用來展示複雜內容。",
+    "tags": [
+      "互動圖表",
+      "架構圖",
+      "程式分析"
+    ],
+    "kind": "repository",
+    "stars": 99217,
+    "starsCheckedAt": "2026-11-24"
+  },
+  {
+    "id": "diagram-design",
+    "name": "Diagram Design",
+    "owner": "cathrynlavery",
+    "repository": "diagram-design",
+    "category": "圖表與視覺化",
+    "description": "以品牌化視覺製作 52 種架構圖、流程圖等圖表，輸出自包含 HTML 和 SVG。",
+    "pickReason": "涵蓋 52 種架構與流程圖，並能輸出自包含 HTML 和 SVG。",
+    "tags": [
+      "圖表",
+      "品牌化",
+      "SVG"
+    ],
+    "kind": "repository",
+    "stars": 71173,
+    "starsCheckedAt": "2026-11-24"
+  },
+  {
+    "id": "chroma",
+    "name": "Chroma",
+    "owner": "chroma-core",
+    "repository": "chroma",
+    "category": "資料庫與資料設計",
+    "description": "開源 AI 搜尋基礎設施，提供向量、混合與全文檢索，可用 Python 或 JavaScript client 建立及查詢 collection。",
+    "pickReason": "用簡潔的 collection API 管理文件、metadata 與向量檢索，適合建立 RAG 和其他 AI 搜尋應用。",
+    "tags": [
+      "向量資料庫",
+      "搜尋",
+      "RAG"
+    ],
+    "kind": "repository",
+    "stars": 29808,
+    "starsCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "craft-anything",
+    "name": "Craft Anything",
+    "owner": "storytold",
+    "repository": "craft-anything",
+    "category": "AI 代理、寫作與研究",
+    "description": "開源 Rust 桌面工具，可檢視網站、應用程式與遊戲的運作方式，再透過 coding agent 建立新版本，並比對原始目標檢查成果。",
+    "pickReason": "把網站與應用程式的檢視、AI 建置及結果比對整合成工作流程，並提供 CLI 與 MCP 工具供 agent 操作。",
+    "tags": [
+      "Rust",
+      "AI coding agent",
+      "MCP"
+    ],
+    "kind": "repository",
+    "stars": 45882,
+    "starsCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "agency-agents",
+    "name": "Agency Agents",
+    "owner": "msitarzewski",
+    "repository": "agency-agents",
+    "category": "AI 代理、寫作與研究",
+    "description": "由多個領域專家型 AI agent 組成的集合，涵蓋工程、設計、行銷、產品等專業分工。",
+    "pickReason": "工程、設計、行銷與產品角色都收進同一組多 agent 團隊，方便比較各領域的分工。",
+    "tags": [
+      "AI agents",
+      "專業角色",
+      "多領域"
+    ],
+    "kind": "repository",
+    "stars": 169970,
+    "starsCheckedAt": "2026-11-24"
+  },
+  {
+    "id": "metagpt",
+    "name": "MetaGPT",
+    "owner": "FoundationAgents",
+    "repository": "MetaGPT",
+    "category": "AI 代理、寫作與研究",
+    "description": "多代理協作框架，將產品經理、架構師、專案經理與工程師等角色及標準作業流程編排成類似軟體公司的工作方式。",
+    "pickReason": "用明確角色分工與 SOP 協作，把一句需求延伸成規格、設計文件與程式碼等產出。",
+    "tags": [
+      "Multi-agent",
+      "軟體開發",
+      "SOP"
+    ],
+    "kind": "repository",
+    "stars": 71529,
+    "starsCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "agent-desktop",
+    "name": "Agent Desktop",
+    "owner": "vercel-labs",
+    "repository": "agent-desktop",
+    "category": "AI 代理、寫作與研究",
+    "description": "跨 macOS、Windows、Linux 的 AI agent 桌面操作 CLI，透過作業系統無障礙樹讀取介面並以元素參照操作，不必依賴截圖或像素比對。",
+    "pickReason": "用結構化的無障礙資訊操作桌面應用，並支援多平台及 MCP，適合需要讓 agent 執行電腦操作的工作流程。",
+    "tags": [
+      "桌面自動化",
+      "Computer Use",
+      "MCP"
+    ],
+    "kind": "repository",
+    "stars": 27433,
+    "starsCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "openai-cookbook",
+    "name": "OpenAI Cookbook",
+    "owner": "openai",
+    "repository": "openai-cookbook",
+    "category": "AI 代理、寫作與研究",
+    "description": "使用 OpenAI API 的程式範例與指南，涵蓋 agents、embeddings、微調、提示工程及多模態等常見任務。",
+    "pickReason": "以可參考的 notebook 和文章展示 API 功能與實作模式，適合快速尋找具體範例。",
+    "tags": [
+      "OpenAI API",
+      "範例",
+      "Notebook"
+    ],
+    "kind": "repository",
+    "stars": 77566,
+    "starsCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "knowledge-work-plugins",
+    "name": "Knowledge Work Plugins",
+    "owner": "anthropics",
+    "repository": "knowledge-work-plugins",
+    "category": "AI 代理、寫作與研究",
+    "description": "為 Claude Cowork 與 Claude Code 提供 11 組職能型外掛，涵蓋生產力、銷售、產品管理、行銷、資料分析等工作流程，整合 skills、connectors 與 slash commands。",
+    "pickReason": "按職能整理可客製化的 AI 工作流程與工具連接器，適合參考如何把 Claude 擴充成團隊專用助理。",
+    "tags": [
+      "Claude Cowork",
+      "Plugin",
+      "職能工作流程"
+    ],
+    "kind": "repository",
+    "stars": 37370,
+    "starsCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "kiri",
+    "name": "Kiri",
+    "owner": "LeeCheneler",
+    "repository": "kiri",
+    "category": "AI 代理、寫作與研究",
+    "description": "在本機執行的 AI 工作空間，讓你研究、寫作與編碼，將對話整理成文章、保存記憶，並把重複任務做成可再次執行的 workflow。",
+    "pickReason": "將 AI session、可持續累積的專案知識與可重複工作流程放在同一個本機工作空間。",
+    "tags": [
+      "AI workspace",
+      "本機執行",
+      "Workflow"
+    ],
+    "kind": "repository",
+    "stars": 3,
+    "starsCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "browse",
+    "name": "browse",
+    "owner": "anomalyco",
+    "repository": "browse",
+    "category": "瀏覽器與網頁",
+    "description": "以 MCP server 和 Chromium 擴充功能，讓 AI agent 使用真實瀏覽器中的分頁、登入狀態與擴充功能，支援讀取頁面、操作、截圖及網路記錄。",
+    "pickReason": "讓 agent 在保留使用者瀏覽器登入狀態的情況下執行網頁任務，並可在需要登入或驗證時交還操作權。",
+    "tags": [
+      "瀏覽器自動化",
+      "MCP",
+      "Chromium"
+    ],
+    "kind": "repository",
+    "stars": 1200,
+    "starsCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "chartdb",
+    "name": "ChartDB",
+    "owner": "chartdb",
+    "repository": "chartdb",
+    "category": "資料庫與資料設計",
+    "description": "以單一查詢匯入資料庫 schema，互動式繪製資料庫圖表並編輯結構。",
+    "pickReason": "從 schema 匯入、繪製關聯圖到結構編輯，都能在同一個互動介面完成。",
+    "tags": [
+      "資料庫",
+      "ER 圖",
+      "Schema"
+    ],
+    "kind": "repository",
+    "stars": 23163,
+    "starsCheckedAt": "2026-11-24"
+  },
+  {
+    "id": "dagster",
+    "name": "Dagster",
+    "owner": "dagster-io",
+    "repository": "dagster",
+    "category": "資料庫與資料設計",
+    "description": "以 Python 建立並協調資料資產的開源資料平台，涵蓋開發、部署、執行觀測與資料血緣追蹤。",
+    "pickReason": "以宣告式資料資產模型結合排程、可觀測性與測試，適合管理從開發到正式環境的資料流程。",
+    "tags": [
+      "資料管線",
+      "Orchestration",
+      "Data assets"
+    ],
+    "kind": "repository",
+    "stars": 16493,
+    "starsCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "humanizer-zh",
+    "name": "Humanizer-zh",
+    "owner": "op7418",
+    "repository": "Humanizer-zh",
+    "category": "AI 代理、寫作與研究",
+    "description": "專為中文語境設計的 AI 寫作去味與潤色 Skill，消除模板化套話與翻譯腔，使生成內容更自然。",
+    "pickReason": "專門處理中文 AI 文字常見的模板套話與翻譯腔，聚焦中文語感。",
+    "tags": [
+      "AI 寫作",
+      "去 AI 味",
+      "文字潤色"
+    ],
+    "kind": "repository",
+    "stars": 23698,
+    "starsCheckedAt": "2026-11-24"
+  },
+  {
+    "id": "last30days",
+    "name": "last30days",
+    "owner": "mvanhorn",
+    "repository": "last30days-skill",
+    "category": "AI 代理、寫作與研究",
+    "description": "跨 Reddit、X、YouTube、HN、Polymarket 搜尋過去 30 天社群討論並統整總結的 AI Agent 研究外掛。",
+    "pickReason": "集中搜尋並彙整最近 30 天各社群平台的討論，用來追查主題近期脈絡。",
+    "tags": [
+      "即時搜尋",
+      "社群研究",
+      "Plugin"
+    ],
+    "kind": "repository",
+    "stars": 73896,
+    "starsCheckedAt": "2026-11-24"
+  },
+  {
+    "id": "modern-web-guidance",
+    "name": "Modern Web Guidance",
+    "owner": "GoogleChrome",
+    "repository": "modern-web-guidance",
+    "category": "瀏覽器與網頁",
+    "description": "為 AI coding agent 提供現代 Web 標準與最新最佳實踐指引，優先採用原生 Web API。",
+    "pickReason": "把現代 Web 標準與最佳實踐整理給 coding agent，並優先採用原生 Web API。",
+    "tags": [
+      "Web 標準",
+      "前端指引",
+      "Agent Skill"
+    ],
+    "kind": "repository",
+    "stars": 25773,
+    "starsCheckedAt": "2026-11-24"
+  },
+  {
+    "id": "scrapling",
+    "name": "Scrapling",
+    "owner": "D4Vinci",
+    "repository": "Scrapling",
+    "category": "瀏覽器與網頁",
+    "description": "具備自適應解析與繞過反爬機制的次世代 Web 爬蟲框架，支援 AI agent 與 MCP 整合。",
+    "pickReason": "自適應解析、反爬處理及 AI agent／MCP 整合收在同一套爬蟲框架。",
+    "tags": [
+      "網頁爬蟲",
+      "自適應解析",
+      "反爬機制"
+    ],
+    "kind": "repository",
+    "stars": 105475,
+    "starsCheckedAt": "2026-11-24"
+  },
+  {
+    "id": "codegraph",
+    "name": "CodeGraph",
+    "owner": "colbymchenry",
+    "repository": "codegraph",
+    "category": "AI 代理、寫作與研究",
+    "description": "以 Tree-sitter 預先索引的本機程式碼知識圖譜，為 AI coding agent 提供語意符號與呼叫鏈結構。",
+    "pickReason": "Tree-sitter 預先索引本機程式碼中的語意符號與呼叫鏈，提供 coding agent 可用的程式關聯。",
+    "tags": [
+      "程式碼圖譜",
+      "Tree-sitter",
+      "Agent Skill"
+    ],
+    "kind": "repository",
+    "stars": 78591,
+    "starsCheckedAt": "2026-11-24"
+  },
+  {
+    "id": "elephant-goldfish-model",
+    "name": "Elephant-Goldfish Model",
+    "owner": "google",
+    "repository": "elephant-goldfish-model",
+    "category": "AI 代理、寫作與研究",
+    "description": "開源 AI 助理 plugin，以 Elephant 整理專案脈絡並草擬規格，再由 Goldfish reviewer 以新脈絡審查文件，協助發現未明說的假設與盲點。",
+    "pickReason": "把規格草擬與獨立審查拆成兩個角色，適合參考它如何讓 agent 工作流程保留人工決策。",
+    "tags": [
+      "AI agent",
+      "規格設計",
+      "文件審查"
+    ],
+    "kind": "repository",
+    "stars": 22800,
+    "starsCheckedAt": "2026-11-25"
+  },
+  {
+    "id": "floorplan",
+    "name": "Floorplan",
+    "owner": "haydenschmitty",
+    "repository": "floorplan",
+    "category": "圖表與視覺化",
+    "description": "由 Claude Code 或 Codex 讀取程式碼並繪製可縮放的互動式白話架構地圖，標出模組、檔案、畫面、前後端請求與外部服務關聯。",
+    "pickReason": "把完整程式碼庫轉成可探索的白話互動地圖，並內建健康檢查、近期 AI 變更追蹤與依規格規劃藍圖功能。",
+    "tags": [
+      "架構地圖",
+      "互動視覺化",
+      "Agent Plugin"
+    ],
+    "kind": "repository",
+    "stars": 6808,
+    "starsCheckedAt": "2026-11-25"
+  },
+  {
+    "id": "openspec",
+    "name": "OpenSpec",
+    "owner": "Fission-AI",
+    "repository": "OpenSpec",
+    "category": "AI 代理、寫作與研究",
+    "description": "給 AI 程式助理用的規格驅動開發（SDD）工具，先把需求寫成規格與變更提案，再讓 AI 依規格實作。",
+    "pickReason": "在動手寫程式前先和 AI 對齊需求與變更範圍，減少 AI 自行猜測需求造成的返工。",
+    "tags": [
+      "規格驅動開發",
+      "AI coding",
+      "變更提案"
+    ],
+    "kind": "repository",
+    "stars": 76112,
+    "starsCheckedAt": "2026-12-01"
+  }
+];

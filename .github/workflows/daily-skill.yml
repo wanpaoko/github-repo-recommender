@@ -1,0 +1,53 @@
+name: Daily skill pick
+
+on:
+  schedule:
+    - cron: "0 1 * * *" # 每天台北時間 09:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: daily-skill
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Update catalog
+        run: node scripts/daily-skill.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+
+      - name: Run tests
+        run: node --test
+
+      - name: Commit and deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then
+            echo "Catalog unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: daily skill pick $(TZ=Asia/Taipei date +%F)"
+          git push
+          # GITHUB_TOKEN 推送不會觸發 push 事件，需手動啟動部署。
+          gh workflow run pages.yml --ref "${GITHUB_REF_NAME}"
