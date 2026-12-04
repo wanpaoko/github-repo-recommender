@@ -14,8 +14,8 @@ export const repositoryData = [
       "自動化"
     ],
     "kind": "repository",
-    "stars": 24802,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 24859,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "archify",
@@ -31,8 +31,8 @@ export const repositoryData = [
       "程式分析"
     ],
     "kind": "repository",
-    "stars": 102381,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 102984,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "diagram-design",
@@ -48,8 +48,8 @@ export const repositoryData = [
       "SVG"
     ],
     "kind": "repository",
-    "stars": 77607,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 78609,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "chroma",
@@ -65,8 +65,8 @@ export const repositoryData = [
       "RAG"
     ],
     "kind": "repository",
-    "stars": 29818,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 29830,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "craft-anything",
@@ -82,8 +82,8 @@ export const repositoryData = [
       "MCP"
     ],
     "kind": "repository",
-    "stars": 47287,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 48104,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "agency-agents",
@@ -99,8 +99,8 @@ export const repositoryData = [
       "多領域"
     ],
     "kind": "repository",
-    "stars": 172701,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 172989,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "metagpt",
@@ -116,8 +116,8 @@ export const repositoryData = [
       "SOP"
     ],
     "kind": "repository",
-    "stars": 71554,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 71567,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "agent-desktop",
@@ -133,8 +133,8 @@ export const repositoryData = [
       "MCP"
     ],
     "kind": "repository",
-    "stars": 27772,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 27961,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "openai-cookbook",
@@ -150,8 +150,8 @@ export const repositoryData = [
       "Notebook"
     ],
     "kind": "repository",
-    "stars": 77602,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 77633,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "knowledge-work-plugins",
@@ -167,8 +167,8 @@ export const repositoryData = [
       "職能工作流程"
     ],
     "kind": "repository",
-    "stars": 37520,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 37587,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "kiri",
@@ -185,7 +185,7 @@ export const repositoryData = [
     ],
     "kind": "repository",
     "stars": 3,
-    "starsCheckedAt": "2026-12-02"
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "browse",
@@ -201,8 +201,8 @@ export const repositoryData = [
       "Chromium"
     ],
     "kind": "repository",
-    "stars": 1257,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 1284,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "chartdb",
@@ -218,8 +218,8 @@ export const repositoryData = [
       "Schema"
     ],
     "kind": "repository",
-    "stars": 23197,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 23204,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "dagster",
@@ -235,8 +235,8 @@ export const repositoryData = [
       "Data assets"
     ],
     "kind": "repository",
-    "stars": 16505,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 16513,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "humanizer-zh",
@@ -252,8 +252,8 @@ export const repositoryData = [
       "文字潤色"
     ],
     "kind": "repository",
-    "stars": 24225,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 24318,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "last30days",
@@ -269,8 +269,8 @@ export const repositoryData = [
       "Plugin"
     ],
     "kind": "repository",
-    "stars": 79340,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 80258,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "modern-web-guidance",
@@ -286,8 +286,8 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 28596,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 28945,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "scrapling",
@@ -303,8 +303,8 @@ export const repositoryData = [
       "反爬機制"
     ],
     "kind": "repository",
-    "stars": 107624,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 107867,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "codegraph",
@@ -320,8 +320,8 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 79411,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 79510,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "elephant-goldfish-model",
@@ -337,8 +337,8 @@ export const repositoryData = [
       "文件審查"
     ],
     "kind": "repository",
-    "stars": 24515,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 24741,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "floorplan",
@@ -354,8 +354,8 @@ export const repositoryData = [
       "Agent Plugin"
     ],
     "kind": "repository",
-    "stars": 7469,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 7549,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "openspec",
@@ -371,8 +371,8 @@ export const repositoryData = [
       "變更提案"
     ],
     "kind": "repository",
-    "stars": 76265,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 76363,
+    "starsCheckedAt": "2026-12-04"
   },
   {
     "id": "agent-skills",
@@ -388,7 +388,24 @@ export const repositoryData = [
       "SKILL.md"
     ],
     "kind": "repository",
-    "stars": 13993,
-    "starsCheckedAt": "2026-12-02"
+    "stars": 15301,
+    "starsCheckedAt": "2026-12-04"
+  },
+  {
+    "id": "rust-anything",
+    "name": "Rust Anything",
+    "owner": "erkamyaman",
+    "repository": "rust-anything",
+    "category": "AI 代理、寫作與研究",
+    "description": "Rust Anything 是協助將應用程式逐步改寫成 Rust 的命令列工具，支援 TypeScript、Python、Go、Java 等多種語言。它會記錄原程式的實際行為，並在每一步比對移植結果。",
+    "pickReason": "改寫語言最怕行為悄悄改變。它以錄製的案例驗證移植結果，並整合 Claude Code、Codex 等 AI 代理，適合想把慢速模組換成 Rust 的團隊。",
+    "tags": [
+      "Rust 移植",
+      "程式碼遷移",
+      "AI 代理"
+    ],
+    "kind": "repository",
+    "stars": 13494,
+    "starsCheckedAt": "2026-12-04"
   }
 ];
