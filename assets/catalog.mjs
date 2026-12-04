@@ -1,6 +1,6 @@
 import { repositoryData } from './repository-data.mjs';
 
-export const categories = ['瀏覽器與網頁', '圖表與視覺化', 'AI 代理、寫作與研究', '資料庫與資料設計'];
+export const categories = ['瀏覽器與網頁', '圖表與視覺化', 'AI 代理、寫作與研究', '資料庫與資料設計', '裝置與系統工具'];
 
 export const repositories = repositoryData.map((repository) => {
   const repositoryUrl = `https://github.com/${repository.owner}/${repository.repository}`;

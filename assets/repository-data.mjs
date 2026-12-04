@@ -407,5 +407,22 @@ export const repositoryData = [
     "kind": "repository",
     "stars": 13494,
     "starsCheckedAt": "2026-12-04"
+  },
+  {
+    "id": "cleanyourtv",
+    "name": "CleanYourTV",
+    "owner": "Gathin23",
+    "repository": "cleanyourtv",
+    "category": "裝置與系統工具",
+    "description": "透過 Wi-Fi 與 ADB 移除 Android TV、Google TV 的預裝冗餘程式與廣告，並換上類似 Apple TV 風格的簡潔主畫面。",
+    "pickReason": "不用接線就能清理智慧電視的冗餘程式與廣告，支援 Sony、TCL、小米等多種機型，兼顧隱私與使用體驗。",
+    "tags": [
+      "Android TV",
+      "去冗餘",
+      "ADB"
+    ],
+    "kind": "repository",
+    "stars": 62722,
+    "starsCheckedAt": "2026-12-03"
   }
 ];
