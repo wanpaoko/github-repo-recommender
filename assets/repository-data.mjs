@@ -14,8 +14,8 @@ export const repositoryData = [
       "自動化"
     ],
     "kind": "repository",
-    "stars": 24859,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 24899,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "archify",
@@ -31,8 +31,8 @@ export const repositoryData = [
       "程式分析"
     ],
     "kind": "repository",
-    "stars": 102984,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 103445,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "diagram-design",
@@ -48,8 +48,8 @@ export const repositoryData = [
       "SVG"
     ],
     "kind": "repository",
-    "stars": 78609,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 79324,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "chroma",
@@ -65,8 +65,8 @@ export const repositoryData = [
       "RAG"
     ],
     "kind": "repository",
-    "stars": 29830,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 29828,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "craft-anything",
@@ -82,8 +82,8 @@ export const repositoryData = [
       "MCP"
     ],
     "kind": "repository",
-    "stars": 48104,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 48817,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "agency-agents",
@@ -99,8 +99,8 @@ export const repositoryData = [
       "多領域"
     ],
     "kind": "repository",
-    "stars": 172989,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 173170,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "metagpt",
@@ -116,8 +116,8 @@ export const repositoryData = [
       "SOP"
     ],
     "kind": "repository",
-    "stars": 71567,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 71573,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "agent-desktop",
@@ -133,8 +133,8 @@ export const repositoryData = [
       "MCP"
     ],
     "kind": "repository",
-    "stars": 27961,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 28133,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "openai-cookbook",
@@ -150,8 +150,8 @@ export const repositoryData = [
       "Notebook"
     ],
     "kind": "repository",
-    "stars": 77633,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 77653,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "knowledge-work-plugins",
@@ -167,8 +167,8 @@ export const repositoryData = [
       "職能工作流程"
     ],
     "kind": "repository",
-    "stars": 37587,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 37615,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "kiri",
@@ -185,7 +185,7 @@ export const repositoryData = [
     ],
     "kind": "repository",
     "stars": 3,
-    "starsCheckedAt": "2026-12-04"
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "browse",
@@ -201,8 +201,8 @@ export const repositoryData = [
       "Chromium"
     ],
     "kind": "repository",
-    "stars": 1284,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 1294,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "chartdb",
@@ -218,8 +218,8 @@ export const repositoryData = [
       "Schema"
     ],
     "kind": "repository",
-    "stars": 23204,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 23202,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "dagster",
@@ -235,8 +235,8 @@ export const repositoryData = [
       "Data assets"
     ],
     "kind": "repository",
-    "stars": 16513,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 16511,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "humanizer-zh",
@@ -252,8 +252,8 @@ export const repositoryData = [
       "文字潤色"
     ],
     "kind": "repository",
-    "stars": 24318,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 24392,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "last30days",
@@ -269,8 +269,8 @@ export const repositoryData = [
       "Plugin"
     ],
     "kind": "repository",
-    "stars": 80258,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 80819,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "modern-web-guidance",
@@ -286,8 +286,8 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 28945,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 29156,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "scrapling",
@@ -303,8 +303,8 @@ export const repositoryData = [
       "反爬機制"
     ],
     "kind": "repository",
-    "stars": 107867,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 108090,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "codegraph",
@@ -320,8 +320,8 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 79510,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 79577,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "elephant-goldfish-model",
@@ -337,8 +337,8 @@ export const repositoryData = [
       "文件審查"
     ],
     "kind": "repository",
-    "stars": 24741,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 25100,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "floorplan",
@@ -354,8 +354,8 @@ export const repositoryData = [
       "Agent Plugin"
     ],
     "kind": "repository",
-    "stars": 7549,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 7616,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "openspec",
@@ -371,8 +371,8 @@ export const repositoryData = [
       "變更提案"
     ],
     "kind": "repository",
-    "stars": 76363,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 76445,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "agent-skills",
@@ -388,8 +388,8 @@ export const repositoryData = [
       "SKILL.md"
     ],
     "kind": "repository",
-    "stars": 15301,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 16235,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "rust-anything",
@@ -405,8 +405,8 @@ export const repositoryData = [
       "AI 代理"
     ],
     "kind": "repository",
-    "stars": 13494,
-    "starsCheckedAt": "2026-12-04"
+    "stars": 14153,
+    "starsCheckedAt": "2026-12-05"
   },
   {
     "id": "cleanyourtv",
@@ -422,7 +422,24 @@ export const repositoryData = [
       "ADB"
     ],
     "kind": "repository",
-    "stars": 62722,
-    "starsCheckedAt": "2026-12-03"
+    "stars": 63170,
+    "starsCheckedAt": "2026-12-05"
+  },
+  {
+    "id": "fast-anything",
+    "name": "fast-anything",
+    "owner": "EL4CTEO",
+    "repository": "fast-anything",
+    "category": "裝置與系統工具",
+    "description": "fast-anything 是一套效能優化命令列工具，能剖析應用程式找出最慢的函式，請 AI 程式代理只把這些熱點改寫成 Rust，再以真實錄製的呼叫驗證結果一致，支援 Python、JS/TS、Go 等多種語言。",
+    "pickReason": "不必整個專案重寫成 Rust，只替換最慢的 5%，並以回放驗證確保行為相同，可逐函式啟用或停用，適合想低風險提升效能的開發者。",
+    "tags": [
+      "效能優化",
+      "Rust",
+      "程式代理"
+    ],
+    "kind": "repository",
+    "stars": 6533,
+    "starsCheckedAt": "2026-12-05"
   }
 ];
