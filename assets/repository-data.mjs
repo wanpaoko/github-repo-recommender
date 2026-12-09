@@ -14,7 +14,7 @@ export const repositoryData = [
       "自動化"
     ],
     "kind": "repository",
-    "stars": 25018,
+    "stars": 25023,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -31,7 +31,7 @@ export const repositoryData = [
       "程式分析"
     ],
     "kind": "repository",
-    "stars": 106592,
+    "stars": 106670,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -48,7 +48,7 @@ export const repositoryData = [
       "SVG"
     ],
     "kind": "repository",
-    "stars": 80993,
+    "stars": 81027,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -65,7 +65,7 @@ export const repositoryData = [
       "RAG"
     ],
     "kind": "repository",
-    "stars": 29855,
+    "stars": 29856,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -82,7 +82,7 @@ export const repositoryData = [
       "MCP"
     ],
     "kind": "repository",
-    "stars": 50843,
+    "stars": 50883,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -99,7 +99,7 @@ export const repositoryData = [
       "多領域"
     ],
     "kind": "repository",
-    "stars": 173806,
+    "stars": 173830,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -116,7 +116,7 @@ export const repositoryData = [
       "SOP"
     ],
     "kind": "repository",
-    "stars": 71601,
+    "stars": 71600,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -133,7 +133,7 @@ export const repositoryData = [
       "MCP"
     ],
     "kind": "repository",
-    "stars": 28600,
+    "stars": 28621,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -150,7 +150,7 @@ export const repositoryData = [
       "Notebook"
     ],
     "kind": "repository",
-    "stars": 77749,
+    "stars": 77752,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -167,7 +167,7 @@ export const repositoryData = [
       "職能工作流程"
     ],
     "kind": "repository",
-    "stars": 37769,
+    "stars": 37773,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -201,7 +201,7 @@ export const repositoryData = [
       "Chromium"
     ],
     "kind": "repository",
-    "stars": 1367,
+    "stars": 1369,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -235,7 +235,7 @@ export const repositoryData = [
       "Data assets"
     ],
     "kind": "repository",
-    "stars": 16525,
+    "stars": 16526,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -252,7 +252,7 @@ export const repositoryData = [
       "文字潤色"
     ],
     "kind": "repository",
-    "stars": 24659,
+    "stars": 24666,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -269,7 +269,7 @@ export const repositoryData = [
       "Plugin"
     ],
     "kind": "repository",
-    "stars": 82621,
+    "stars": 82667,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -286,7 +286,7 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 29853,
+    "stars": 29868,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -303,7 +303,7 @@ export const repositoryData = [
       "反爬機制"
     ],
     "kind": "repository",
-    "stars": 108646,
+    "stars": 108671,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -320,7 +320,7 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 79919,
+    "stars": 79929,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -337,7 +337,7 @@ export const repositoryData = [
       "文件審查"
     ],
     "kind": "repository",
-    "stars": 26317,
+    "stars": 26340,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -354,7 +354,7 @@ export const repositoryData = [
       "Agent Plugin"
     ],
     "kind": "repository",
-    "stars": 7806,
+    "stars": 7810,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -371,7 +371,7 @@ export const repositoryData = [
       "變更提案"
     ],
     "kind": "repository",
-    "stars": 76748,
+    "stars": 76756,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -388,7 +388,7 @@ export const repositoryData = [
       "SKILL.md"
     ],
     "kind": "repository",
-    "stars": 18003,
+    "stars": 18024,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -405,7 +405,7 @@ export const repositoryData = [
       "AI 代理"
     ],
     "kind": "repository",
-    "stars": 15504,
+    "stars": 15567,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -422,7 +422,7 @@ export const repositoryData = [
       "ADB"
     ],
     "kind": "repository",
-    "stars": 64018,
+    "stars": 64042,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -439,7 +439,7 @@ export const repositoryData = [
       "程式代理"
     ],
     "kind": "repository",
-    "stars": 7119,
+    "stars": 7125,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -456,7 +456,7 @@ export const repositoryData = [
       "範本混搭"
     ],
     "kind": "repository",
-    "stars": 6417,
+    "stars": 6432,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -473,7 +473,7 @@ export const repositoryData = [
       "AI 編程"
     ],
     "kind": "repository",
-    "stars": 5766,
+    "stars": 5807,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -490,7 +490,7 @@ export const repositoryData = [
       "去 AI 感"
     ],
     "kind": "repository",
-    "stars": 3453,
+    "stars": 3459,
     "starsCheckedAt": "2026-12-09"
   },
   {
@@ -507,7 +507,7 @@ export const repositoryData = [
       "基準測試"
     ],
     "kind": "repository",
-    "stars": 3325,
+    "stars": 3327,
     "starsCheckedAt": "2026-12-09"
   }
 ];
