@@ -14,8 +14,8 @@ export const repositoryData = [
       "自動化"
     ],
     "kind": "repository",
-    "stars": 25060,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 25104,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "archify",
@@ -31,8 +31,8 @@ export const repositoryData = [
       "程式分析"
     ],
     "kind": "repository",
-    "stars": 107286,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 107797,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "diagram-design",
@@ -48,8 +48,8 @@ export const repositoryData = [
       "SVG"
     ],
     "kind": "repository",
-    "stars": 81261,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 81495,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "chroma",
@@ -65,8 +65,8 @@ export const repositoryData = [
       "RAG"
     ],
     "kind": "repository",
-    "stars": 29854,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 29860,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "craft-anything",
@@ -82,8 +82,8 @@ export const repositoryData = [
       "MCP"
     ],
     "kind": "repository",
-    "stars": 51304,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 51715,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "agency-agents",
@@ -99,8 +99,8 @@ export const repositoryData = [
       "多領域"
     ],
     "kind": "repository",
-    "stars": 173994,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 174191,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "metagpt",
@@ -116,8 +116,8 @@ export const repositoryData = [
       "SOP"
     ],
     "kind": "repository",
-    "stars": 71612,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 71622,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "agent-desktop",
@@ -133,8 +133,8 @@ export const repositoryData = [
       "MCP"
     ],
     "kind": "repository",
-    "stars": 28723,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 28815,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "openai-cookbook",
@@ -150,8 +150,8 @@ export const repositoryData = [
       "Notebook"
     ],
     "kind": "repository",
-    "stars": 77773,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 77791,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "knowledge-work-plugins",
@@ -167,8 +167,8 @@ export const repositoryData = [
       "職能工作流程"
     ],
     "kind": "repository",
-    "stars": 37837,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 37894,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "kiri",
@@ -185,7 +185,7 @@ export const repositoryData = [
     ],
     "kind": "repository",
     "stars": 3,
-    "starsCheckedAt": "2026-12-10"
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "browse",
@@ -201,8 +201,8 @@ export const repositoryData = [
       "Chromium"
     ],
     "kind": "repository",
-    "stars": 1382,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 1403,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "chartdb",
@@ -218,8 +218,8 @@ export const repositoryData = [
       "Schema"
     ],
     "kind": "repository",
-    "stars": 23220,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 23228,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "dagster",
@@ -235,8 +235,8 @@ export const repositoryData = [
       "Data assets"
     ],
     "kind": "repository",
-    "stars": 16530,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 16537,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "humanizer-zh",
@@ -252,8 +252,8 @@ export const repositoryData = [
       "文字潤色"
     ],
     "kind": "repository",
-    "stars": 24740,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 24812,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "last30days",
@@ -269,8 +269,8 @@ export const repositoryData = [
       "Plugin"
     ],
     "kind": "repository",
-    "stars": 83094,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 83468,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "modern-web-guidance",
@@ -286,8 +286,8 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 30053,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 30197,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "scrapling",
@@ -303,8 +303,8 @@ export const repositoryData = [
       "反爬機制"
     ],
     "kind": "repository",
-    "stars": 108875,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 109030,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "codegraph",
@@ -320,8 +320,8 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 80006,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 80065,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "elephant-goldfish-model",
@@ -337,8 +337,8 @@ export const repositoryData = [
       "文件審查"
     ],
     "kind": "repository",
-    "stars": 26533,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 26746,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "floorplan",
@@ -354,8 +354,8 @@ export const repositoryData = [
       "Agent Plugin"
     ],
     "kind": "repository",
-    "stars": 7862,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 8000,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "openspec",
@@ -371,8 +371,8 @@ export const repositoryData = [
       "變更提案"
     ],
     "kind": "repository",
-    "stars": 76845,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 76920,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "agent-skills",
@@ -388,8 +388,8 @@ export const repositoryData = [
       "SKILL.md"
     ],
     "kind": "repository",
-    "stars": 18188,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 18293,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "rust-anything",
@@ -405,8 +405,8 @@ export const repositoryData = [
       "AI 代理"
     ],
     "kind": "repository",
-    "stars": 15852,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 16091,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "cleanyourtv",
@@ -422,8 +422,8 @@ export const repositoryData = [
       "ADB"
     ],
     "kind": "repository",
-    "stars": 64181,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 64286,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "fast-anything",
@@ -439,8 +439,8 @@ export const repositoryData = [
       "程式代理"
     ],
     "kind": "repository",
-    "stars": 7200,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 7266,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "opengame",
@@ -456,8 +456,8 @@ export const repositoryData = [
       "範本混搭"
     ],
     "kind": "repository",
-    "stars": 6573,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 6692,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "100x-engineer-skill",
@@ -473,8 +473,8 @@ export const repositoryData = [
       "AI 編程"
     ],
     "kind": "repository",
-    "stars": 6000,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 6152,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "unslop-anything",
@@ -490,8 +490,8 @@ export const repositoryData = [
       "去 AI 感"
     ],
     "kind": "repository",
-    "stars": 3503,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 3553,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "inference-optimisation-skill",
@@ -507,8 +507,8 @@ export const repositoryData = [
       "基準測試"
     ],
     "kind": "repository",
-    "stars": 3343,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 3352,
+    "starsCheckedAt": "2026-12-12"
   },
   {
     "id": "skills",
@@ -524,7 +524,24 @@ export const repositoryData = [
       "前端工具"
     ],
     "kind": "repository",
-    "stars": 2954,
-    "starsCheckedAt": "2026-12-10"
+    "stars": 3024,
+    "starsCheckedAt": "2026-12-12"
+  },
+  {
+    "id": "langcore-live2d-studio",
+    "name": "LangCore Live2D Studio",
+    "owner": "Misakago",
+    "repository": "langcore-live2d-studio",
+    "category": "瀏覽器與網頁",
+    "description": "以瀏覽器原生 WebGL2 實作、不依賴任何 SDK 的 Live2D 工作室。可將單張角色設定圖拆成 47 個圖層的模型，支援 Physics3 物理擺動，並以本機 MediaPipe 進行 ARKit 52 臉部追蹤。",
+    "pickReason": "完全在瀏覽器內運行，臉部追蹤不上傳資料、重視隱私，還附有 Agent Skill 與多語介面，適合研究 WebGL2 動畫與 VTuber 技術。",
+    "tags": [
+      "Live2D",
+      "WebGL2",
+      "臉部追蹤"
+    ],
+    "kind": "repository",
+    "stars": 2499,
+    "starsCheckedAt": "2026-12-12"
   }
 ];
