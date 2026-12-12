@@ -14,7 +14,7 @@ export const repositoryData = [
       "自動化"
     ],
     "kind": "repository",
-    "stars": 25104,
+    "stars": 25129,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -31,7 +31,7 @@ export const repositoryData = [
       "程式分析"
     ],
     "kind": "repository",
-    "stars": 107797,
+    "stars": 108534,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -48,7 +48,7 @@ export const repositoryData = [
       "SVG"
     ],
     "kind": "repository",
-    "stars": 81495,
+    "stars": 81668,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -65,7 +65,7 @@ export const repositoryData = [
       "RAG"
     ],
     "kind": "repository",
-    "stars": 29860,
+    "stars": 29867,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -82,7 +82,7 @@ export const repositoryData = [
       "MCP"
     ],
     "kind": "repository",
-    "stars": 51715,
+    "stars": 52010,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -99,7 +99,7 @@ export const repositoryData = [
       "多領域"
     ],
     "kind": "repository",
-    "stars": 174191,
+    "stars": 174349,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -116,7 +116,7 @@ export const repositoryData = [
       "SOP"
     ],
     "kind": "repository",
-    "stars": 71622,
+    "stars": 71629,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -133,7 +133,7 @@ export const repositoryData = [
       "MCP"
     ],
     "kind": "repository",
-    "stars": 28815,
+    "stars": 28860,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -150,7 +150,7 @@ export const repositoryData = [
       "Notebook"
     ],
     "kind": "repository",
-    "stars": 77791,
+    "stars": 77805,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -167,7 +167,7 @@ export const repositoryData = [
       "職能工作流程"
     ],
     "kind": "repository",
-    "stars": 37894,
+    "stars": 37933,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -201,7 +201,7 @@ export const repositoryData = [
       "Chromium"
     ],
     "kind": "repository",
-    "stars": 1403,
+    "stars": 1413,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -218,7 +218,7 @@ export const repositoryData = [
       "Schema"
     ],
     "kind": "repository",
-    "stars": 23228,
+    "stars": 23231,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -235,7 +235,7 @@ export const repositoryData = [
       "Data assets"
     ],
     "kind": "repository",
-    "stars": 16537,
+    "stars": 16541,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -252,7 +252,7 @@ export const repositoryData = [
       "文字潤色"
     ],
     "kind": "repository",
-    "stars": 24812,
+    "stars": 24851,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -269,7 +269,7 @@ export const repositoryData = [
       "Plugin"
     ],
     "kind": "repository",
-    "stars": 83468,
+    "stars": 83729,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -286,7 +286,7 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 30197,
+    "stars": 30354,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -303,7 +303,7 @@ export const repositoryData = [
       "反爬機制"
     ],
     "kind": "repository",
-    "stars": 109030,
+    "stars": 109142,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -320,7 +320,7 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 80065,
+    "stars": 80097,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -337,7 +337,7 @@ export const repositoryData = [
       "文件審查"
     ],
     "kind": "repository",
-    "stars": 26746,
+    "stars": 26899,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -354,7 +354,7 @@ export const repositoryData = [
       "Agent Plugin"
     ],
     "kind": "repository",
-    "stars": 8000,
+    "stars": 8043,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -371,7 +371,7 @@ export const repositoryData = [
       "變更提案"
     ],
     "kind": "repository",
-    "stars": 76920,
+    "stars": 76948,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -388,7 +388,7 @@ export const repositoryData = [
       "SKILL.md"
     ],
     "kind": "repository",
-    "stars": 18293,
+    "stars": 18441,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -405,7 +405,7 @@ export const repositoryData = [
       "AI 代理"
     ],
     "kind": "repository",
-    "stars": 16091,
+    "stars": 16293,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -422,7 +422,7 @@ export const repositoryData = [
       "ADB"
     ],
     "kind": "repository",
-    "stars": 64286,
+    "stars": 64419,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -439,7 +439,7 @@ export const repositoryData = [
       "程式代理"
     ],
     "kind": "repository",
-    "stars": 7266,
+    "stars": 7329,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -456,7 +456,7 @@ export const repositoryData = [
       "範本混搭"
     ],
     "kind": "repository",
-    "stars": 6692,
+    "stars": 6763,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -473,7 +473,7 @@ export const repositoryData = [
       "AI 編程"
     ],
     "kind": "repository",
-    "stars": 6152,
+    "stars": 6361,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -490,7 +490,7 @@ export const repositoryData = [
       "去 AI 感"
     ],
     "kind": "repository",
-    "stars": 3553,
+    "stars": 3663,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -507,7 +507,7 @@ export const repositoryData = [
       "基準測試"
     ],
     "kind": "repository",
-    "stars": 3352,
+    "stars": 3364,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -524,7 +524,7 @@ export const repositoryData = [
       "前端工具"
     ],
     "kind": "repository",
-    "stars": 3024,
+    "stars": 3074,
     "starsCheckedAt": "2026-12-12"
   },
   {
@@ -541,7 +541,24 @@ export const repositoryData = [
       "臉部追蹤"
     ],
     "kind": "repository",
-    "stars": 2499,
+    "stars": 2835,
+    "starsCheckedAt": "2026-12-12"
+  },
+  {
+    "id": "sprite-stacking",
+    "name": "sprite-stacking",
+    "owner": "danielwh2",
+    "repository": "sprite-stacking",
+    "category": "AI 代理、寫作與研究",
+    "description": "一個 Agent skill，能把頂、側、前、後四張像素美術視角圖，雕刻成可旋轉的偽 3D 堆疊精靈。支援 Claude Code、Codex、Cursor 等工具，並附帶切片 CLI 與獨立 HTML 檢視器。",
+    "pickReason": "做像素風遊戲或原型時，不必手動建模，只要交給 AI 代理就能得到可旋轉、可匯出的 3D 精靈，還附場景、光影與天氣預覽，很適合收藏。",
+    "tags": [
+      "像素美術",
+      "偽 3D",
+      "Agent Skill"
+    ],
+    "kind": "repository",
+    "stars": 2309,
     "starsCheckedAt": "2026-12-12"
   }
 ];
