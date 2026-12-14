@@ -577,5 +577,22 @@ export const repositoryData = [
     "kind": "repository",
     "stars": 1536,
     "starsCheckedAt": "2026-12-13"
+  },
+  {
+    "id": "magpie",
+    "name": "magpie",
+    "owner": "yetone",
+    "repository": "magpie",
+    "category": "AI 代理、寫作與研究",
+    "description": "把 Claude、ChatGPT、Copilot、GLM、Kimi Code 等訂閱方案與 API key 匯集到一個本機 gateway，讓 Claude Code、Codex、Claude Desktop 等任何代理都能使用；一個方案額度用完時自動切換到下一個。",
+    "pickReason": "不再讓訂閱方案綁死在單一代理，統一管理各代理的模型設定，並提供額度用完自動接手，支援 macOS、Windows、Linux 與 Docker。",
+    "tags": [
+      "AI 代理",
+      "模型 gateway",
+      "訂閱方案"
+    ],
+    "kind": "repository",
+    "stars": 48644,
+    "starsCheckedAt": "2026-12-14"
   }
 ];
