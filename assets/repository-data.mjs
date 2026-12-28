@@ -14,8 +14,8 @@ export const repositoryData = [
       "自動化"
     ],
     "kind": "repository",
-    "stars": 25613,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 25637,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "archify",
@@ -31,8 +31,8 @@ export const repositoryData = [
       "程式分析"
     ],
     "kind": "repository",
-    "stars": 114460,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 114784,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "diagram-design",
@@ -48,8 +48,8 @@ export const repositoryData = [
       "SVG"
     ],
     "kind": "repository",
-    "stars": 84246,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 84398,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "chroma",
@@ -65,8 +65,8 @@ export const repositoryData = [
       "RAG"
     ],
     "kind": "repository",
-    "stars": 29951,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 29966,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "craft-anything",
@@ -82,8 +82,8 @@ export const repositoryData = [
       "MCP"
     ],
     "kind": "repository",
-    "stars": 56247,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 56501,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "agency-agents",
@@ -99,8 +99,8 @@ export const repositoryData = [
       "多領域"
     ],
     "kind": "repository",
-    "stars": 178279,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 178507,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "metagpt",
@@ -116,8 +116,8 @@ export const repositoryData = [
       "SOP"
     ],
     "kind": "repository",
-    "stars": 71871,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 71880,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "agent-desktop",
@@ -133,8 +133,8 @@ export const repositoryData = [
       "MCP"
     ],
     "kind": "repository",
-    "stars": 29629,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 29661,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "openai-cookbook",
@@ -150,8 +150,8 @@ export const repositoryData = [
       "Notebook"
     ],
     "kind": "repository",
-    "stars": 78762,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 78792,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "knowledge-work-plugins",
@@ -167,8 +167,8 @@ export const repositoryData = [
       "職能工作流程"
     ],
     "kind": "repository",
-    "stars": 38671,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 38720,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "kiri",
@@ -185,7 +185,7 @@ export const repositoryData = [
     ],
     "kind": "repository",
     "stars": 3,
-    "starsCheckedAt": "2026-12-27"
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "browse",
@@ -201,8 +201,8 @@ export const repositoryData = [
       "Chromium"
     ],
     "kind": "repository",
-    "stars": 1655,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 1675,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "chartdb",
@@ -218,8 +218,8 @@ export const repositoryData = [
       "Schema"
     ],
     "kind": "repository",
-    "stars": 23259,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 23264,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "dagster",
@@ -235,8 +235,8 @@ export const repositoryData = [
       "Data assets"
     ],
     "kind": "repository",
-    "stars": 16591,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 16598,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "humanizer-zh",
@@ -252,8 +252,8 @@ export const repositoryData = [
       "文字潤色"
     ],
     "kind": "repository",
-    "stars": 25683,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 25774,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "last30days",
@@ -269,8 +269,8 @@ export const repositoryData = [
       "Plugin"
     ],
     "kind": "repository",
-    "stars": 87912,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 88230,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "modern-web-guidance",
@@ -286,8 +286,8 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 31845,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 31937,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "scrapling",
@@ -303,8 +303,8 @@ export const repositoryData = [
       "反爬機制"
     ],
     "kind": "repository",
-    "stars": 110688,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 110797,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "codegraph",
@@ -320,8 +320,8 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 81245,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 81331,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "elephant-goldfish-model",
@@ -337,8 +337,8 @@ export const repositoryData = [
       "文件審查"
     ],
     "kind": "repository",
-    "stars": 28390,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 28494,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "floorplan",
@@ -354,8 +354,8 @@ export const repositoryData = [
       "Agent Plugin"
     ],
     "kind": "repository",
-    "stars": 8708,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 8733,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "openspec",
@@ -371,8 +371,8 @@ export const repositoryData = [
       "變更提案"
     ],
     "kind": "repository",
-    "stars": 77888,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 77954,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "agent-skills",
@@ -388,8 +388,8 @@ export const repositoryData = [
       "SKILL.md"
     ],
     "kind": "repository",
-    "stars": 21768,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 21951,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "rust-anything",
@@ -405,8 +405,8 @@ export const repositoryData = [
       "AI 代理"
     ],
     "kind": "repository",
-    "stars": 18500,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 18592,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "cleanyourtv",
@@ -422,8 +422,8 @@ export const repositoryData = [
       "ADB"
     ],
     "kind": "repository",
-    "stars": 66921,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 67156,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "fast-anything",
@@ -439,8 +439,8 @@ export const repositoryData = [
       "程式代理"
     ],
     "kind": "repository",
-    "stars": 8329,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 8374,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "opengame",
@@ -456,8 +456,8 @@ export const repositoryData = [
       "範本混搭"
     ],
     "kind": "repository",
-    "stars": 7819,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 7905,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "100x-engineer-skill",
@@ -473,8 +473,8 @@ export const repositoryData = [
       "AI 編程"
     ],
     "kind": "repository",
-    "stars": 10303,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 10997,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "unslop-anything",
@@ -490,8 +490,8 @@ export const repositoryData = [
       "去 AI 感"
     ],
     "kind": "repository",
-    "stars": 5289,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 5344,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "inference-optimisation-skill",
@@ -507,8 +507,8 @@ export const repositoryData = [
       "基準測試"
     ],
     "kind": "repository",
-    "stars": 3874,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 3881,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "skills",
@@ -524,8 +524,8 @@ export const repositoryData = [
       "前端工具"
     ],
     "kind": "repository",
-    "stars": 3839,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 3862,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "langcore-live2d-studio",
@@ -541,8 +541,8 @@ export const repositoryData = [
       "臉部追蹤"
     ],
     "kind": "repository",
-    "stars": 4129,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 4171,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "sprite-stacking",
@@ -558,8 +558,8 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 3198,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 3235,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "open-artifacts",
@@ -575,8 +575,8 @@ export const repositoryData = [
       "協作編輯"
     ],
     "kind": "repository",
-    "stars": 2132,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 2147,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "magpie",
@@ -592,8 +592,8 @@ export const repositoryData = [
       "訂閱方案"
     ],
     "kind": "repository",
-    "stars": 52623,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 52931,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "skill-distill",
@@ -609,8 +609,8 @@ export const repositoryData = [
       "代理評測"
     ],
     "kind": "repository",
-    "stars": 1674,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 1685,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "explainer-video",
@@ -626,8 +626,8 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 6839,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 7232,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "popost",
@@ -643,8 +643,8 @@ export const repositoryData = [
       "社群內容"
     ],
     "kind": "repository",
-    "stars": 11861,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 12233,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "ai-studio-skill",
@@ -660,8 +660,8 @@ export const repositoryData = [
       "網頁設計"
     ],
     "kind": "repository",
-    "stars": 2039,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 2121,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "ply2d",
@@ -677,8 +677,8 @@ export const repositoryData = [
       "Canvas"
     ],
     "kind": "repository",
-    "stars": 3198,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 3235,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "opentv",
@@ -694,8 +694,8 @@ export const repositoryData = [
       "本機優先"
     ],
     "kind": "repository",
-    "stars": 2668,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 2732,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "banana3-25d-parallax",
@@ -711,8 +711,8 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 1416,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 1420,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "blender-anything",
@@ -728,8 +728,8 @@ export const repositoryData = [
       "Agent Skill"
     ],
     "kind": "repository",
-    "stars": 2482,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 2595,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "unslop-godot",
@@ -745,8 +745,8 @@ export const repositoryData = [
       "遊戲除錯"
     ],
     "kind": "repository",
-    "stars": 1346,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 1349,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "prompt-and-agent-engineering",
@@ -762,8 +762,8 @@ export const repositoryData = [
       "程式碼審查"
     ],
     "kind": "repository",
-    "stars": 1574,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 1653,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "gpt-code-video-skills",
@@ -779,8 +779,8 @@ export const repositoryData = [
       "提示詞反推"
     ],
     "kind": "repository",
-    "stars": 1639,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 1774,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "inkworks-skill",
@@ -796,8 +796,8 @@ export const repositoryData = [
       "three.js"
     ],
     "kind": "repository",
-    "stars": 1206,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 1221,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "paywall-expert",
@@ -813,8 +813,8 @@ export const repositoryData = [
       "A/B 測試"
     ],
     "kind": "repository",
-    "stars": 1221,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 1242,
+    "starsCheckedAt": "2026-12-28"
   },
   {
     "id": "icon-design",
@@ -830,7 +830,24 @@ export const repositoryData = [
       "代理技能"
     ],
     "kind": "repository",
-    "stars": 1158,
-    "starsCheckedAt": "2026-12-27"
+    "stars": 1169,
+    "starsCheckedAt": "2026-12-28"
+  },
+  {
+    "id": "ref-to-pptx-skill",
+    "name": "Ref-to-PPTX Skill",
+    "owner": "forguse",
+    "repository": "ref-to-pptx-skill",
+    "category": "AI 代理、寫作與研究",
+    "description": "給 Codex 等 AI 代理使用的簡報製作 Skill，依視覺參考稿與內容材料設計版面，先產生 HTML 預覽，再匯出可編輯的 PowerPoint。",
+    "pickReason": "把參考版式、預覽檢查與 PPTX 匯出串成完整流程，還附可離線瀏覽的字體樣本册，適合製作學術與專題簡報。",
+    "tags": [
+      "簡報製作",
+      "Agent Skill",
+      "可編輯 PPTX"
+    ],
+    "kind": "repository",
+    "stars": 1100,
+    "starsCheckedAt": "2026-12-28"
   }
 ];
